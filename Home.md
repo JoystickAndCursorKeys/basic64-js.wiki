@@ -24,7 +24,10 @@ Note: This is NOT a Commodore 64 (full) emulator. _What is the difference?_ [Che
 
 # Distribution
 
-You can either download the package (not yet), or go to the hosted website (also not yet), to use it.
+You can either download the package (not yet), or go to the hosted website to use it.
+
+[Go to website](https://joystickandcursorkeys.github.io/basic64-js/index.html)
+
 
 # Why?
 Why did I create this implementation of commodore 64 basic?
