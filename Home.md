@@ -1,4 +1,4 @@
-Welcome to the basic64-js wiki!
+Welcome to the Basic-64/js wiki!
 
 
 BASIC 64/JS is a javascript implementation of Commodore64 basic, that is intended to run in the browser.
