@@ -1,1 +1,20 @@
 Welcome to the basic64-js wiki!
+
+BASIC 64/JS is a javascript implementation of Commodore64 basic, that is intended to run in the browser.
+It includes the full screen basic editor.
+
+Note: This is NOT a Commodore 64 (full) emulator. What is the difference? Check Here.
+
+
+Features
+* Runs in any (modern*) browser
+* No need to install
+* Optimized for editing basic programs
+* Vic2 emulation
+* Screen editor emulation
+* Tries to be 99% basic compatible
+* Added modern features
+* Classic look and feel editing environment
+
+
+
