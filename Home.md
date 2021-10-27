@@ -9,7 +9,8 @@ It includes the full screen basic editor.
 Note: This is NOT a Commodore 64 (full) emulator. What is the difference? [Check Here](https://github.com/JoystickAndCursorKeys/basic64-js/wiki/Not-emulation).
 
 
-Features
+# Features
+
 * Runs in any (modern*) browser
 * No need to install
 * Optimized for editing basic programs
@@ -21,5 +22,7 @@ Features
 * Classic look and feel editing environment
 * Storage. Save / Load your programs to browser storage.
 
+# Distribution
 
+You can either download the package (not yet), or go to the hosted website (also not yet), to use it.
 
