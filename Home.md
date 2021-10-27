@@ -13,13 +13,13 @@ Features
 * Runs in any (modern*) browser
 * No need to install
 * Optimized for editing basic programs
-* Vic2 emulation (poke/peek)
- -- Sprites
- -- Text mode - full PETSCII character set
+* Vic2 emulation (poke/peek); Sprites, Text mode, full PETSCII character set
 * Screen editor emulation
+* PETSCII control characters. Example: clear/home. Colors: White, Black, Red, ...
 * Tries to be 99% basic compatible
 * Added modern features
 * Classic look and feel editing environment
+* Storage. Save / Load your programs to browser storage.
 
 
 
