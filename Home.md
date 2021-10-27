@@ -14,8 +14,8 @@ Features
 * No need to install
 * Optimized for editing basic programs
 * Vic2 emulation (poke/peek)
-* * Sprites
-* * Text mode - full PETSCII character set
+ * Sprites
+ * Text mode - full PETSCII character set
 * Screen editor emulation
 * Tries to be 99% basic compatible
 * Added modern features
