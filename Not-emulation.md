@@ -11,6 +11,7 @@ Below is a short list, on what I see as the difference between these two.
 3. Roms. An emulator needs roms to run.
 4. Disk images. An emulator can load diskimages of the target platform.
 5. Machine code can be executed.
+6. Memory & Memory mapped IO. The memory map of the C64 is being followed. You can peek and poke directly to the hardware to get any task done.
 
 ## New implementation of BASIC
 1. Functional emulation of hardware. Screen, Sounds, Keyboard and Disk will still be emulated. But only on high level.
@@ -18,4 +19,5 @@ Below is a short list, on what I see as the difference between these two.
 3. No Roms are needed.  It's a complete recoding very loosely based on the existing roms, inside Javascript.
 4. No machine code can be executed.
 5. Extra features. Extra features are added to make the experience more optimal, on modern hardware.
+6. VIC2 is being simulated by limited Memory Mapped IO, for the basic and documented features of the Vic2 chip.
 
