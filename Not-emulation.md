@@ -1,1 +1,21 @@
-Basic64 / JS is not emulation of the commodore 64, it is a re-implementation of the BASIC and VIC chip.
+Basic64 / JS is not emulation of the commodore 64, it is a new implementation of the BASIC and VIC chip.
+
+# Difference
+What is the difference?
+
+Below is a short list, on what I see as the difference between these two.
+
+## Hardware Emulation
+1. Emulates the hardware of a computer, including all keyboards, graphics, sounds, other input and output devices, and timing.
+2. An emulator is really a new complete implementation on the target computer.  It is a complex system.
+3. Roms. An emulator needs roms to run.
+4. Disk images. An emulator can load diskimages of the target platform.
+5. Machine code can be executed.
+
+## New implementation of BASIC
+1. Functional emulation of hardware. Screen, Sounds, Keyboard and Disk will still be emulated. But only on high level.
+2. Timings. The timings will not be emulated. So raster effects are out of scope.
+3. No Roms are needed.  It's a complete recoding very loosely based on the existing roms, inside Javascript.
+4. No machine code can be executed.
+5. Extra features. Extra features are added to make the experience more optimal, on modern hardware.
+
