@@ -1,7 +1,9 @@
 Welcome to the Basic-64/js wiki!
 
+(Short: BJ64)
 
-BASIC 64/JS is a javascript implementation of Commodore64 basic, that is intended to run in the browser.
+
+BJ64 is a javascript implementation of Commodore64 basic, that is intended to run in the browser.
 It includes the full screen basic editor.
 
 ![](https://raw.githubusercontent.com/JoystickAndCursorKeys/basic64-js/main/doc/screenshot.png)
