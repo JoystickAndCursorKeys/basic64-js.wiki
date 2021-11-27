@@ -11,7 +11,7 @@ It includes the full screen basic editor.
 Note: This is NOT a Commodore 64 (full) emulator. _What is the difference?_ [Check Here](https://github.com/JoystickAndCursorKeys/basic64-js/wiki/Not-emulation).
 
 
-# Features
+# Goals
 
 * Runs in any (modern*) browser
 * No need to install
