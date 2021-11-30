@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/JoystickAndCursorKeys/basic64-js/main/doc/userguides.jpg)
 
-The best way to get into programming is by doing. Take example programs and modify them.
+The most fun way of getting the hang of programming is by doing. Take example programs, modify them and see what happens.
 Below are a number of examples, from simple to medium, which you can type into the emulator directly. 
 For the longer ones you can also copy and past them into the emulator.
 
@@ -9,6 +9,9 @@ For the longer ones you can also copy and past them into the emulator.
 * 15 print chr$(5)      **; prints control character 147 to the screen change text color to white**
 * 20 print "hello world"  **; prints the text "Hello World" on the screen**
 * 25 poke 53280,0 : poke 53281,0 **;changes the border and background color to 0 (black)
+
+**Exercise**
+Change the color of the background. 
 
 
 # Simple Snake
