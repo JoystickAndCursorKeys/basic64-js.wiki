@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/JoystickAndCursorKeys/basic64-js/main/doc/userguides.jpg)
+
 # Hello World
 * 10 print chr$(147)    **; prints control character 147 to the screen to clear the screen**
 * 15 print chr$(5)      **; prints control character 147 to the screen change text color to white**
