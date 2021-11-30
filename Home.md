@@ -25,7 +25,8 @@ Note: This is NOT a Commodore 64 (full) emulator. _What is the difference?_ [Che
 * Storage. Save / Load your programs to browser storage.
 
 # Examples
-Easy examples to copy and paste directly into the basic emulator
+Easy examples to copy and paste directly into the basic emulator.
+[Examples](https://github.com/JoystickAndCursorKeys/basic64-js/wiki/Examples)
 
 # Distribution
 
