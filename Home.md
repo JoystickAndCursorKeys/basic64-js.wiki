@@ -16,13 +16,16 @@ Note: This is NOT a Commodore 64 (full) emulator. _What is the difference?_ [Che
 * Runs in any (modern*) browser
 * No need to install
 * Optimized for editing basic programs
+* Screen editor emulation. To get that look-and-feel from a Commodore computer.
 * Vic2 emulation (poke/peek); Sprites, Text mode, full PETSCII character set
-* Screen editor emulation
 * PETSCII control characters. Example: clear/home. Colors: White, Black, Red, ...
 * Tries to be 99% basic compatible
 * Added modern features
 * Classic look and feel editing environment
 * Storage. Save / Load your programs to browser storage.
+
+# Examples
+Easy examples to copy and paste directly into the basic emulator
 
 # Distribution
 
