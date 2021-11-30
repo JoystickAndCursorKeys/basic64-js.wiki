@@ -1,5 +1,9 @@
 ![](https://raw.githubusercontent.com/JoystickAndCursorKeys/basic64-js/main/doc/userguides.jpg)
 
+The best way to get into programming is by doing. Take example programs and modify them.
+Below are a number of examples, from simple to medium, which you can type into the emulator directly. 
+For the longer ones you can also copy and past them into the emulator.
+
 # Hello World
 * 10 print chr$(147)    **; prints control character 147 to the screen to clear the screen**
 * 15 print chr$(5)      **; prints control character 147 to the screen change text color to white**
