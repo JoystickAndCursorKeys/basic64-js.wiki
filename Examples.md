@@ -34,5 +34,5 @@ NOTE: Line 100 has no purpose, and is removed from the code walkthrough
 * 290 goto170 **;loop**
 * 300 print" ** game over ** " **;game over**
 * 310 geta$ : ifa$<>" "thengoto310 **;check key, if not space, keep trying **
-* 320 goto110 **;start game again
+* 320 goto110 **;start game again**
 
