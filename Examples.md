@@ -1,4 +1,5 @@
 `100 fort=0to39:poke1024+t,102:next`
+
 `110 print""`
 `120 fort=0to39:poke1024+t,102:next`
 `130 fort=0to39:poke1984+t,102:next`
