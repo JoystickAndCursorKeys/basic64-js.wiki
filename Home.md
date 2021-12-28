@@ -30,7 +30,7 @@ Easy examples to copy and paste directly into the basic emulator.
 
 # Compatibility
 Check here how compatible the emulator is with the Commodore 64.
-[Examples](https://github.com/JoystickAndCursorKeys/basic64-js/wiki/Compatibility)
+[Compatibility](https://github.com/JoystickAndCursorKeys/basic64-js/wiki/Compatibility)
 
 # Distribution
 
