@@ -58,22 +58,22 @@ Partial implementation
 `pos`
 `fre`
 
-No yet implemented
-_close_
-_cmd_
-_cont_
-_def_
-_dim_
-_fn_
-_get#_
-_on_
-_open_
-_print#_
-_status_
-_π_
-
 Will not support
 `sys`
 `usr`
 `verify`
 `wait`
+
+No yet implemented
+`close`
+`cmd`
+`cont`
+`def`
+`dim`
+`fn`
+`get#`
+`on`
+`open`
+`print#`
+`status`
+`π`
