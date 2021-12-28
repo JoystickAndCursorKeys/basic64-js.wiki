@@ -28,6 +28,10 @@ Note: This is NOT a Commodore 64 (full) emulator. _What is the difference?_ [Che
 Easy examples to copy and paste directly into the basic emulator.
 [Examples](https://github.com/JoystickAndCursorKeys/basic64-js/wiki/Examples)
 
+# Compatibility
+Check here how compatible the emulator is with the Commodore 64.
+[Examples](https://github.com/JoystickAndCursorKeys/basic64-js/wiki/Compatibility)
+
 # Distribution
 
 You can either download the package (not yet), or go to the hosted website to use it.
