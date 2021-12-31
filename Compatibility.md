@@ -5,6 +5,7 @@
 `chr$`
 `clr`
 `cos`
+`dim`
 `data`
 `end`
 `exp`
@@ -69,7 +70,6 @@ No yet implemented
 `cmd`
 `cont`
 `def`
-`dim`
 `fn`
 `get#`
 `on`
