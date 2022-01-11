@@ -7,7 +7,7 @@ Some of these are Final Cartridge, Power Card ridge and Simon's Basic.
 
 The extended commands are not copied from any other cartridge, but new re imagined commands instead.
 
-# General
+# General Extended
 ## XON
 Turn on Extended commands.
 
@@ -52,6 +52,7 @@ Normalize spaces inside your program
 ## RESET
 Reset the basic emulator
 
+# General
 
 ## TURBO
 Put the emulator in turbo mode. Your program should be approx. 50x faster.
@@ -67,6 +68,12 @@ Only use for "Lazy Timing", since a loop-jiffy is approx 1/50th of a second, but
 ## SLOW
 Put the emulator in normal mode. (ie. exit Turbo mode).
 
+## PATH _X1, _Y1, _X2, _Y1, _Progress, _XOut, _YOut
+Returns a point on a hypothetical line, between beginning (_Progress=0) and end (_Progress=1).
+_XOut and _YOut are output parameters, and must be variables.
+
+# Text & Bitmap commands
+
 ## MODE _Mode
 Select between the different text and graphics modes.
 * 0 - Text mode, mono color
@@ -74,14 +81,12 @@ Select between the different text and graphics modes.
 * 2 - Hires, mono color
 * 3 - Hires, multi color
 
-# Text & Bitmap commands
 ## COLOR _RegisterIndex, _ColorIndex
 Set the color registers to a specified color index.
 
 Examples:
 * COLOR 0,1 : REM SET BORDER TO WHITE
 * COLOR 1,0 : REM BACKGROUND COLOR TO BLACK
-
 
 The colors that can be set this way are.
 * 00 - Border color
@@ -109,5 +114,24 @@ Clear the screen
 
 ## PEN _ColorIndex
 Setting pen color to the specified color index, between (0-15).
+
+## PENPOS _PenX, _PenY
+Setting pen position to the specified x,y position.
+
+
+## CHAR _X, _Y, _CharCode
+Change a character on the screen to character with _CharCode
+
+## CHAR( _X, _Y )
+Retrieve a character code from the screen on position _X, _Y
+
+## CHARCOL _X, _Y, _Color
+Change a character color on the screen to color _Color
+
+## CHARCOL( _X, _Y )
+Retrieve a character color from the screen on position _X, _Y
+
+
+
 
 ## Bitmap screen commands (Hires)
