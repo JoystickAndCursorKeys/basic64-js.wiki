@@ -22,11 +22,17 @@ List Extended commands.
 ## DIR
 Read the directory, but do not destroy the basic listing.
 
+## DELETE
+Delete a file.
+
 ## DISKLABEL
 Set the label of the disk to the desired name.
 
 
 # Programming
+
+## SEEK <searchstring>
+LIST all lines which contains the specified searchstring.
 
 ## PANIC
 Return the screen mode to readable text.  In case you got stuck with unreadable text, or in hires mode.
@@ -37,6 +43,67 @@ Same as the print command, but the output goes into the debugging console.
 ## UNNEW
 When you did a new command, and just realized you should not have.
 
-# Graphics
+## RENUMBER <startline>,<step>
+Change line-numbers in your program
 
-TODO
+## REFORMAT
+Normalize spaces inside your program
+
+## RESET
+Reset the basic emulator
+
+
+## TURBO
+Put the emulator in turbo mode. Your program should be approx. 50x faster.
+Tip: The cursor will flicker quicker when in Turbo mode, so you will be able to tell quickly when in editing mode.
+
+## SYNCTIME
+Synchronizing the time of the emulator with your host computer.  By default, 00:00:00 is set to the time the emulator was started.
+
+## WJIFFY
+Slow down turbo mode, and wait for the next loop-jiffy to expire.
+Only use for "Lazy Timing", since a loop-jiffy is approx 1/50th of a second, but this may not be accurate.
+
+## SLOW
+Put the emulator in normal mode. (ie. exit Turbo mode).
+
+## MODE <Mode>
+Select between the different text and graphics modes.
+0 - Text mode, mono color
+1 - Text mode, multi color
+2 - Hires, mono color
+3 - Hires, multi color
+
+# Text & Bitmap commands
+## COLOR <regIndex>, <colIndex>
+Set the color registers to a specified color index.
+Examples:
+ COLOR 0,1 : REM SET BORDER TO WHITE
+ COLOR 1,0 : REM BACKGROUND COLOR TO BLACK
+
+The colors that can be set this way are.
+00 - Border color
+01 - Background Color
+02 - Background/Multi Color #1
+03 - Background/Multi Color #2
+04 - Sprite/Multi Color #1
+05 - Sprite/Multi Color #2
+06 - Sprite color 1
+07 - Sprite color 2
+08 - Sprite color 3
+09 - Sprite color 4
+10 - Sprite color 5
+11 - Sprite color 6
+12 - Sprite color 7
+13 - Sprite color 8
+
+
+# Text screen commands
+
+## CLS
+Clear the screen
+
+## PEN <ColorIndex>
+Setting pen color to the specified color index, between (0-15).
+
+## Bitmap screen commands (Hires)
