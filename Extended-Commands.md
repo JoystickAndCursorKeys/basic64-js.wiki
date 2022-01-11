@@ -99,6 +99,8 @@ The colors that can be set this way are.
 * 12 - Sprite color 7
 * 13 - Sprite color 8
 
+## BORDER _ColorIndex
+Set the border color.  This is equivalent to COLOR 0,_ColorIndex.
 
 # Text screen commands
 
