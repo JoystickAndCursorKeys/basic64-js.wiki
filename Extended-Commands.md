@@ -43,7 +43,7 @@ Same as the print command, but the output goes into the debugging console.
 ## UNNEW
 When you did a new command, and just realized you should not have.
 
-## RENUMBER <StartLine>,<Step>
+## RENUMBER _StartLine,_Step
 Change line-numbers in your program
 
 ## REFORMAT
@@ -67,7 +67,7 @@ Only use for "Lazy Timing", since a loop-jiffy is approx 1/50th of a second, but
 ## SLOW
 Put the emulator in normal mode. (ie. exit Turbo mode).
 
-## MODE Mode
+## MODE _Mode
 Select between the different text and graphics modes.
 `0 - Text mode, mono color`
 `1 - Text mode, multi color`
@@ -75,7 +75,7 @@ Select between the different text and graphics modes.
 `3 - Hires, multi color`
 
 # Text & Bitmap commands
-## COLOR regIndex, colIndex
+## COLOR _RegisterIndex, _ColorIndex
 Set the color registers to a specified color index.
 
 Examples:
@@ -105,7 +105,7 @@ The colors that can be set this way are.
 ## CLS
 Clear the screen
 
-## PEN ColorIndex
+## PEN _ColorIndex
 Setting pen color to the specified color index, between (0-15).
 
 ## Bitmap screen commands (Hires)
