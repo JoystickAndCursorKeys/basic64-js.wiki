@@ -31,8 +31,8 @@ Set the label of the disk to the desired name.
 
 # Programming
 
-## SEEK <searchstring>
-LIST all lines which contains the specified searchstring.
+## SEEK SearchString
+LIST all lines which contains the specified search-string.
 
 ## PANIC
 Return the screen mode to readable text.  In case you got stuck with unreadable text, or in hires mode.
@@ -43,7 +43,7 @@ Same as the print command, but the output goes into the debugging console.
 ## UNNEW
 When you did a new command, and just realized you should not have.
 
-## RENUMBER <startline>,<step>
+## RENUMBER <StartLine>,<Step>
 Change line-numbers in your program
 
 ## REFORMAT
@@ -67,15 +67,15 @@ Only use for "Lazy Timing", since a loop-jiffy is approx 1/50th of a second, but
 ## SLOW
 Put the emulator in normal mode. (ie. exit Turbo mode).
 
-## MODE <Mode>
+## MODE Mode
 Select between the different text and graphics modes.
-0 - Text mode, mono color
-1 - Text mode, multi color
-2 - Hires, mono color
-3 - Hires, multi color
+`0 - Text mode, mono color`
+`1 - Text mode, multi color`
+`2 - Hires, mono color`
+`3 - Hires, multi color`
 
 # Text & Bitmap commands
-## COLOR <regIndex>, <colIndex>
+## COLOR regIndex, colIndex
 Set the color registers to a specified color index.
 
 Examples:
@@ -105,7 +105,7 @@ The colors that can be set this way are.
 ## CLS
 Clear the screen
 
-## PEN <ColorIndex>
+## PEN ColorIndex
 Setting pen color to the specified color index, between (0-15).
 
 ## Bitmap screen commands (Hires)
