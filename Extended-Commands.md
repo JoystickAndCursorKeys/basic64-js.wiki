@@ -144,7 +144,7 @@ Each color cell on the screen, can have a maximum of 4 colors.
 Depending on the graphics mode, these 4 colors can be set per cell, or are global.
 #TODO, more here
 
-#GCOLDEF _ColorShortIndex, _ColorIndex
+##GCOLDEF _ColorShortIndex, _ColorIndex
 This is related to the GPEN command.  The _ColorShortIndex will be used to draw pixels to the screen.
 But the color cell decides the actual color that will be displayed for each short-index (between 0 and 2).
 With this command you can tell the graphics pen, to not only draw the pixels with the _ColorShortIndex, but also set the color cell
@@ -153,28 +153,28 @@ If this is confusing, you should read more about color cells on the Commodore 64
 is not that simple to just plot a blue pixel on the screen.  First you need to plot the pixel, and then you need to tell the color cell
 in which it lays, what color the pixel is supposed to be displayed at. 
 
-#GCOLORS _Col0, _Col1, _Col2
+##GCOLORS _Col0, _Col1, _Col2
 This command is equal to running in sequence `GCOLDEF 0,_firstcolor: GCOLDEF 1,_secondcolor: GCOLDEF 2,_thirdcolor`
 
-#LINE _X1,_Y1,_X2,_Y2
+##LINE _X1,_Y1,_X2,_Y2
 Draws a line with the current pen and color definitions.
 
-#BOX _X1,_Y1,_X2,_Y2
+##BOX _X1,_Y1,_X2,_Y2
 Draws a box with the current pen and color definitions.
 
-#HLINE _X1,_Y1,_X2
+##HLINE _X1,_Y1,_X2
 Draws a horizontal line with the current pen and color definitions.
 
-#HLINE _X1,_Y1,_X2
+##HLINE _X1,_Y1,_X2
 Draws a horizontal line with the current pen and color definitions.
 
-#PLOT _X1,_Y1
+##PLOT _X1,_Y1
 Draws a single pixel with the current pen and color definitions.
 
-#PIXEL(_X1,_Y1 )
+##PIXEL(_X1,_Y1 )
 Retrieves a single pixel. The returned value will be the _ShortColorIndex of the pixel.
 
-#PIXCOL(_X1,_Y1 )
+##PIXCOL(_X1,_Y1 )
 Retrieves the color of single pixel. The returned value will be the _ColorIndex of the pixel.
 
 
