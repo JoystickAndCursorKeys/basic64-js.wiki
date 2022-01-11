@@ -77,25 +77,25 @@ Select between the different text and graphics modes.
 # Text & Bitmap commands
 ## COLOR <regIndex>, <colIndex>
 Set the color registers to a specified color index.
-Examples:
- COLOR 0,1 : REM SET BORDER TO WHITE
- COLOR 1,0 : REM BACKGROUND COLOR TO BLACK
+`Examples:`
+ `COLOR 0,1 : REM SET BORDER TO WHITE`
+ `COLOR 1,0 : REM BACKGROUND COLOR TO BLACK`
 
 The colors that can be set this way are.
-00 - Border color
-01 - Background Color
-02 - Background/Multi Color #1
-03 - Background/Multi Color #2
-04 - Sprite/Multi Color #1
-05 - Sprite/Multi Color #2
-06 - Sprite color 1
-07 - Sprite color 2
-08 - Sprite color 3
-09 - Sprite color 4
-10 - Sprite color 5
-11 - Sprite color 6
-12 - Sprite color 7
-13 - Sprite color 8
+`00 - Border color`
+`01 - Background Color`
+`02 - Background/Multi Color #1`
+`03 - Background/Multi Color #2`
+`04 - Sprite/Multi Color #1`
+`05 - Sprite/Multi Color #2`
+`06 - Sprite color 1`
+`07 - Sprite color 2`
+`08 - Sprite color 3`
+`09 - Sprite color 4`
+`10 - Sprite color 5`
+`11 - Sprite color 6`
+`12 - Sprite color 7`
+`13 - Sprite color 8`
 
 
 # Text screen commands
