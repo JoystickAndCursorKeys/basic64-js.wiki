@@ -132,6 +132,49 @@ Change a character color on the screen to color _Color
 Retrieve a character color from the screen on position _X, _Y
 
 
+# Bitmap screen commands (Hires)
+
+##GCLS
+Clear the screen for Graphics or bitmap mode.
+
+##GPEN _ColorShortIndex
+Set the color-short-index for the graphics pen.
+This short index is either; 0,1,2 or 3
+Each color cell on the screen, can have a maximum of 4 colors.
+Depending on the graphics mode, these 4 colors can be set per cell, or are global.
+#TODO, more here
+
+#GCOLDEF _ColorShortIndex, _ColorIndex
+This is related to the GPEN command.  The _ColorShortIndex will be used to draw pixels to the screen.
+But the color cell decides the actual color that will be displayed for each short-index (between 0 and 2).
+With this command you can tell the graphics pen, to not only draw the pixels with the _ColorShortIndex, but also set the color cell
+so that these short indexes will match the desired display color.
+If this is confusing, you should read more about color cells on the Commodore 64.  On the C64, and other 8-bit computers it
+is not that simple to just plot a blue pixel on the screen.  First you need to plot the pixel, and then you need to tell the color cell
+in which it lays, what color the pixel is supposed to be displayed at. 
+
+#GCOLORS _Col0, _Col1, _Col2
+This command is equal to running in sequence `GCOLDEF 0,_firstcolor: GCOLDEF 1,_secondcolor: GCOLDEF 2,_thirdcolor`
+
+#LINE _X1,_Y1,_X2,_Y2
+Draws a line with the current pen and color definitions.
+
+#BOX _X1,_Y1,_X2,_Y2
+Draws a box with the current pen and color definitions.
+
+#HLINE _X1,_Y1,_X2
+Draws a horizontal line with the current pen and color definitions.
+
+#HLINE _X1,_Y1,_X2
+Draws a horizontal line with the current pen and color definitions.
+
+#PLOT _X1,_Y1
+Draws a single pixel with the current pen and color definitions.
+
+#PIXEL(_X1,_Y1 )
+Retrieves a single pixel. The returned value will be the _ShortColorIndex of the pixel.
+
+#PIXCOL(_X1,_Y1 )
+Retrieves the color of single pixel. The returned value will be the _ColorIndex of the pixel.
 
 
-## Bitmap screen commands (Hires)
