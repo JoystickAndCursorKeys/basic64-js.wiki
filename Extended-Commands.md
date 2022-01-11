@@ -69,10 +69,10 @@ Put the emulator in normal mode. (ie. exit Turbo mode).
 
 ## MODE _Mode
 Select between the different text and graphics modes.
-`0 - Text mode, mono color`
-`1 - Text mode, multi color`
-`2 - Hires, mono color`
-`3 - Hires, multi color`
+> 0 - Text mode, mono color
+> 1 - Text mode, multi color
+> 2 - Hires, mono color
+> 3 - Hires, multi color
 
 # Text & Bitmap commands
 ## COLOR _RegisterIndex, _ColorIndex
