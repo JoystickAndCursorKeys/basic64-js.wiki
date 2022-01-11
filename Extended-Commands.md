@@ -19,10 +19,10 @@ List Extended commands.
 
 # Disk
 
-## Dir
+## DIR
 Read the directory, but do not destroy the basic listing.
 
-## DiskLabel
+## DISKLABEL
 Set the label of the disk to the desired name.
 
 
@@ -34,7 +34,7 @@ Return the screen mode to readable text.  In case you got stuck with unreadable 
 ## DEBUG
 Same as the print command, but the output goes into the debugging console.
 
-## unnew
+## UNNEW
 When you did a new command, and just realized you should not have.
 
 # Graphics
