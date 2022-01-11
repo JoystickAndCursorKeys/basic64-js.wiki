@@ -142,7 +142,7 @@ Set the color-short-index for the graphics pen.
 This short index is either; 0,1,2 or 3
 Each color cell on the screen, can have a maximum of 4 colors.
 Depending on the graphics mode, these 4 colors can be set per cell, or are global.
-**#TODO, more here**
+
 
 ## GCOLDEF _ColorShortIndex, _ColorIndex
 This is related to the GPEN command.  The _ColorShortIndex will be used to draw pixels to the screen.
