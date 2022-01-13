@@ -1,5 +1,5 @@
 Basic64 / JS is not a full emulation of the Commodore 64, 
-it is an emulation of C64 BASIC, the VIC chip and some additions to make coding in Basic on the C64 comfortable.  
+it is an emulation of C64 BASIC, the VIC chip and some additions to make coding in Basic on the C64 comfortable directly from the browser.  
 
 # Difference
 What is the difference?
@@ -9,6 +9,7 @@ you will have better access to other aspects of Commodore Basic, which most Emul
 Also there is a basic extension you can enable so you want need to resort to machine code.
 
 In other words, it's commodore basic re imagined, but optimized for a browser experience.
+In contrast, full emulators, are optimized for compatibility with games and demos.
 
 Below is a short list, of the differences between full emulation, and Basic emulation.
 
