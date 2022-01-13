@@ -6,7 +6,9 @@ What is the difference?
 
 In short, you can't resort to machine code to improve your coding, but
 you will have better access to other aspects of Commodore Basic, which most Emulators won't give you, since it breaks compatibility. 
-Below is a short list, on what I see as the difference between these two.
+Also there is a basic extension you can enable so you want need to resort to machine code.
+
+Below is a short list, of the differences between full emulation, and Basic emulation.
 
 ## Emulation of BASIC
 1. Functional emulation of hardware. Screen, Sounds, Keyboard and Disk will still be emulated, but not on low level.
