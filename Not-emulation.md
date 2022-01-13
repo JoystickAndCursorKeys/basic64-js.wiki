@@ -1,4 +1,4 @@
-Basic64 / JS is not a full emulation of the commodore 64, 
+Basic64 / JS is not a full emulation of the Commodore 64, 
 it is an emulation of C64 BASIC, the VIC chip and some additions to make coding in Basic on the C64 comfortable.  
 
 # Difference
