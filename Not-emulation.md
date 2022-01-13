@@ -8,6 +8,8 @@ In short, you can't resort to machine code to improve your coding, but
 you will have better access to other aspects of Commodore Basic, which most Emulators won't give you, since it breaks compatibility. 
 Also there is a basic extension you can enable so you want need to resort to machine code.
 
+In other words, it's commodore basic re imagined, but optimized for a browser experience.
+
 Below is a short list, of the differences between full emulation, and Basic emulation.
 
 ## Emulation of BASIC
