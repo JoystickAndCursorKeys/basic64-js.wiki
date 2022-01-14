@@ -11,6 +11,10 @@ It includes the full screen basic editor.
 Note: This is NOT a Commodore 64 (full) emulator. _What is the difference?_ [Check Here](https://github.com/JoystickAndCursorKeys/basic64-js/wiki/Not-emulation).
 
 
+For starting programming in Commodore basic, there are many resources online.
+On that I can recommend is this one: [Commodore Basic on the C64 Wiki](https://www.c64-wiki.com/wiki/BASIC)
+
+
 # Goals
 
 * Runs in any (modern*) browser
