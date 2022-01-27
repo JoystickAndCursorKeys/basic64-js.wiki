@@ -177,4 +177,24 @@ Retrieves a single pixel. The returned value will be the _ShortColorIndex of the
 ## PIXCOL(_X1,_Y1 )
 Retrieves the color of single pixel. The returned value will be the _ColorIndex of the pixel.
 
+# Sprite Commands
 
+## SPRITE _SPNO, _ONOFFFLAG
+Enables or disables sprite _SPNO (0-7).  _ONOFFFLAG is 1 for enable, 0 for disable
+
+## SPOS _SPNO, _X, _Y
+Positions the sprite _SPNO on position _X, _Y
+
+## SFRAME _SPNO, _FRNO
+Sets the sprite _SPNO to the frame _FRNO
+
+## SPOKE _SPNO, _OFF, _VAL
+Sets a byte sprite memory inside the current frame, on offset _OFF (0-62)
+
+
+
+
+
+
+
+See example: [Sprite Example](https://joystickandcursorkeys.github.io/basic64-js/index.html?linkpgm=https%3A%2F%2Fraw.githubusercontent.com%2FJoystickAndCursorKeys%2Fbasic64-js%2Fmain%2Fdoc%2Fspriteanim.bas&x)
