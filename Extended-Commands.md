@@ -185,6 +185,9 @@ Enables or disables sprite _SPNO (0-7).  _ONOFFFLAG is 1 for enable, 0 for disab
 ## SPOS _SPNO, _X, _Y
 Positions the sprite _SPNO on position _X, _Y
 
+## SCOL _SPNO, _COL
+Sets the sprite _SPNO to color _COL
+
 ## SFRAME _SPNO, _FRNO
 Sets the sprite _SPNO to the frame _FRNO
 
