@@ -53,3 +53,10 @@ NOTE: Line 100 has no purpose, and is removed from the code walkthrough
 * 310 geta$ : ifa$<>" "thengoto310 **;check key, if not space, keep trying **
 * 320 goto110 **;start game again**
 
+#Extended commands
+
+Basic64-JS extended commands make many things easier, then in vanilla Basic.
+
+Here are some examples:
+
+ 
