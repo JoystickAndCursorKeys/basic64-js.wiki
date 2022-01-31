@@ -53,6 +53,10 @@ NOTE: Line 100 has no purpose, and is removed from the code walkthrough
 * 310 geta$ : ifa$<>" "thengoto310 **;check key, if not space, keep trying **
 * 320 goto110 **;start game again**
 
+# TicTacToe
+
+[Play TicTacToe](https://joystickandcursorkeys.github.io/basic64-js/index.html?linkpgm=https%3A%2F%2Fraw.githubusercontent.com%2FJoystickAndCursorKeys%2Fbasic64-js%2Fmain%2Fdoc%2Ftictactoe.bas)
+
 # Extended commands
 
 Basic64-JS extended commands make many things easier, then in vanilla Basic.
