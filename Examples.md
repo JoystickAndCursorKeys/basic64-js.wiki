@@ -63,7 +63,8 @@ Basic64-JS extended commands make many things easier, then in vanilla Basic.
 
 Here are some examples:
 
-Sprites example1: [Sprite Example](https://joystickandcursorkeys.github.io/basic64-js/index.html?linkpgm=https%3A%2F%2Fraw.githubusercontent.com%2FJoystickAndCursorKeys%2Fbasic64-js%2Fmain%2Fdoc%2Fspriteanim.bas&x)
+[Sprite Example](https://joystickandcursorkeys.github.io/basic64-js/index.html?linkpgm=https%3A%2F%2Fraw.githubusercontent.com%2FJoystickAndCursorKeys%2Fbasic64-js%2Fmain%2Fdoc%2Fspriteanim.bas&x)
 
-Sprites example2: [Sprite Example](https://joystickandcursorkeys.github.io/basic64-js/index.html?linkpgm=https%3A%2F%2Fraw.githubusercontent.com%2FJoystickAndCursorKeys%2Fbasic64-js%2Fmain%2Fdoc%2Fspriteanim2.bas&x)
+[Sprite Example](https://joystickandcursorkeys.github.io/basic64-js/index.html?linkpgm=https%3A%2F%2Fraw.githubusercontent.com%2FJoystickAndCursorKeys%2Fbasic64-js%2Fmain%2Fdoc%2Fspriteanim2.bas&x)
 
+[Mandelbrot fractal](https://raw.githubusercontent.com/JoystickAndCursorKeys/basic64-js/main/doc/mandelbrot.bas)
