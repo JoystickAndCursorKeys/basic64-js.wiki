@@ -11,3 +11,12 @@ Enter to activate it.
 Escape to leave current (sub) menu.
 Tab/F9 to leave the power menu, without existing the submenu.
 
+#The main menus
+
+Basic - View or format your basic listing
+Virtual Disk - Browse / load / delete / create virtual disks
+Import - Import and Export files from you computer
+Clipboard - Copy and Paste listings
+Settings and Docs - Change the default behaviour of the emulator and link to the documentation
+Tools - Generate program URLs to share on social media
+Reset - Hard reset the emulator
