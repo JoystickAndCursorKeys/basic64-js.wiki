@@ -11,7 +11,7 @@ Tab was chosen for the same reason, but also some keyboards have awkward way to 
 * Escape to leave current (sub) menu.
 * Tab/F9 to leave the power menu, without exiting the submenu.
 
-#The main menus
+# The main menus
 
 * Basic - View or format your basic listing
 * Virtual Disk - Browse / load / delete / create virtual disks
@@ -20,3 +20,9 @@ Tab was chosen for the same reason, but also some keyboards have awkward way to 
 * Settings and Docs - Change the default behaviour of the emulator and link to the documentation
 * Tools - Generate program URLs to share on social media
 * Reset - Hard reset the emulator
+
+# What about the mouse?
+
+There is no mouse support for the Power Menu.
+Maybe in a later version. But right now efforts are to make
+the Commodore 64 - Basic, experience authentic. And that means, keyboard only.
