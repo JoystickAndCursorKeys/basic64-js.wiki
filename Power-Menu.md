@@ -7,9 +7,9 @@ Tab was chosen for the same reason, but also some keyboards have awkward way to 
 # Navigate the menu
 * Up, Down, Enter and Escape are used to navigate the menu.
 * Up and Down to select an option, or submenu.
-* Enter to activate it.
+* Enter to activate or enter it.
 * Escape to leave current (sub) menu.
-* Tab/F9 to leave the power menu, without existing the submenu.
+* Tab/F9 to leave the power menu, without exiting the submenu.
 
 #The main menus
 
