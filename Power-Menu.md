@@ -1,5 +1,5 @@
 Menu features of the emulator can be configured.  Also there are utilities to make it easier to use.  The power Menu helps with this.
-
+![]( https://raw.githubusercontent.com/JoystickAndCursorKeys/basic64-js/main/doc/scrn-powermenu.png)
 # Enter the menu
 The menu can be entered with either F9 or "TAB" key.  F9 was chosen, since the C64 does not have a F9 key.
 Tab was chosen for the same reason, but also some keyboards have awkward way to access the function keys. Like "FN" + "F9".
