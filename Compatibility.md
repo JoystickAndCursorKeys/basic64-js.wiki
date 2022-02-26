@@ -53,6 +53,7 @@
 `time$`
 `to`
 `val`
+`π`
 
 Partial implementation
 `time$`
@@ -76,4 +77,3 @@ No yet implemented
 `open`
 `print#`
 `status`
-`π`
