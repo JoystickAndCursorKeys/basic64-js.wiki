@@ -66,7 +66,7 @@ Will not support
 `verify`
 `wait`
 
-No yet implemented
+Not yet implemented
 `close`
 `cmd`
 `cont`
