@@ -191,8 +191,8 @@ Sets the sprite _SPNO to color _COL
 ## SFRAME _SPNO, _FRNO
 Sets the sprite _SPNO to the frame _FRNO
 
-## SPOKE _SPNO, _OFF, _VAL
-Sets a byte sprite memory inside the current frame, on offset _OFF (0-62)
+## SPOKE _FRNO, _OFF, _VAL
+Sets a byte sprite memory inside frame _FRNO, on offset _OFF (0-62)
 
 See example1: [Sprite Example](https://joystickandcursorkeys.github.io/basic64-js/index.html?linkpgm=https%3A%2F%2Fraw.githubusercontent.com%2FJoystickAndCursorKeys%2Fbasic64-js%2Fmain%2Fdoc%2Fspriteanim.bas&x)
 
