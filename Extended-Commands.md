@@ -188,6 +188,12 @@ Positions the sprite _SPNO on position _X, _Y
 ## SCOL _SPNO, _COL
 Sets the sprite _SPNO to color _COL
 
+## EXPERIMENTAL: SCOLMOD _SPNO, _COLMOD
+Sets the sprite _SPNO to color mode _COLMOD (0=single color, 1=multi color)
+
+## EXPERIMENTAL: SDOUBLE _SPNO, _XDOUBLE, _YDOUBLE
+Expand the sprite _SPNO in 2x size. _DOUBLE and _YDOUBLE, can be 0 for false, 1 for true
+
 ## SFRAME _SPNO, _FRNO
 Sets the sprite _SPNO to the frame _FRNO
 
