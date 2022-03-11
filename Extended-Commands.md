@@ -197,8 +197,19 @@ Expand the sprite _SPNO in 2x size. _DOUBLE and _YDOUBLE, can be 0 for false, 1 
 ## SFRAME _SPNO, _FRNO
 Sets the sprite _SPNO to the frame _FRNO
 
-## SPOKE _FRNO, _OFF, _VAL
+## SFPOKE _FRNO, _OFF, _VAL
 Sets a byte sprite memory inside frame _FRNO, on offset _OFF (0-62)
+
+## EXPERIMENTAL: SFCOPY _SRCFRNO, _DSTFRNO
+Copy a frame from one sprite frame buffer to another
+
+## EXPERIMENTAL: SFX _FRNO, _EFFECTNO
+Apply an effect to the sprite frame buffer
+- 0: mirror the sprite horizontally
+- 1: mirror the sprite vertically
+- 10: Make the sprite semi transparent, by dithering, first pixel is off 
+- 11: Make the sprite semi transparent, by dithering, first pixel is on
+
 
 See example1: [Sprite Example](https://joystickandcursorkeys.github.io/basic64-js/index.html?linkpgm=https%3A%2F%2Fraw.githubusercontent.com%2FJoystickAndCursorKeys%2Fbasic64-js%2Fmain%2Fdoc%2Fspriteanim.bas&x)
 
