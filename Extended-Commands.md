@@ -11,6 +11,8 @@ The extended commands are not copied from any other cartridge, but new re imagin
 ## XON
 Turn on Extended commands.
 
+***
+
 ## XOFF
 Turn off Extended commands.
 
@@ -192,6 +194,11 @@ Positions the sprite _SPNO on position _X, _Y
 
 ## SCOL _SPNO, _COL
 Sets the sprite _SPNO to color _COL
+
+## SCOLMOD _SPNO, _COLORMODE
+Sets the sprite _SPNO to color mode _COLORMODE
+ColorMode: 0 -> Single color hires spite
+ColorMode: 1 -> Multi color lores sprite
 
 ## EXPERIMENTAL: SCOLMOD _SPNO, _COLMOD
 Sets the sprite _SPNO to color mode _COLMOD (0=single color, 1=multi color)
