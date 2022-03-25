@@ -197,8 +197,8 @@ Sets the sprite _SPNO to color _COL
 
 ## SCOLMOD _SPNO, _COLORMODE
 Sets the sprite _SPNO to color mode _COLORMODE
-ColorMode: 0 -> Single color hires spite
-ColorMode: 1 -> Multi color lores sprite
+- ColorMode: 0 -> Single color hires spite
+- ColorMode: 1 -> Multi color lores sprite
 
 ## EXPERIMENTAL: SCOLMOD _SPNO, _COLMOD
 Sets the sprite _SPNO to color mode _COLMOD (0=single color, 1=multi color)
