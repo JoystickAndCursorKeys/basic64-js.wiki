@@ -200,10 +200,7 @@ Sets the sprite _SPNO to color mode _COLORMODE
 - ColorMode: 0 -> Single color hires spite
 - ColorMode: 1 -> Multi color lores sprite
 
-## EXPERIMENTAL: SCOLMOD _SPNO, _COLMOD
-Sets the sprite _SPNO to color mode _COLMOD (0=single color, 1=multi color)
-
-## EXPERIMENTAL: SDOUBLE _SPNO, _XDOUBLE, _YDOUBLE
+## SDOUBLE _SPNO, _XDOUBLE, _YDOUBLE
 Expand the sprite _SPNO in 2x size. _DOUBLE and _YDOUBLE, can be 0 for false, 1 for true
 
 ## SFRAME _SPNO, _FRNO
@@ -212,13 +209,19 @@ Sets the sprite _SPNO to the frame _FRNO
 ## SFPOKE _FRNO, _OFF, _VAL
 Sets a byte sprite memory inside frame _FRNO, on offset _OFF (0-62)
 
-## EXPERIMENTAL: SFCOPY _SRCFRNO, _DSTFRNO
-Copy a frame from one sprite frame buffer to another
+## SFCOPY _SRC_FRNO, _DEST_FRNO
+Copies/Clones the sprite frame data from source frame to destination frame
 
-## EXPERIMENTAL: SFX _FRNO, _EFFECTNO
+## SFXFLIP _FRNO
+Flips a sprite frame on the x axis
+
+## SFYFLIP _FRNO
+Flips a sprite frame on the y axis
+
+## SFX _FRNO, _EFFECTNO
 Apply an effect to the sprite frame buffer
-- 0: mirror the sprite horizontally
-- 1: mirror the sprite vertically
+- 0: mirror the sprite horizontally (see SFXFLIP)
+- 1: mirror the sprite vertically   (see SFYFLIP) 
 - 10: Make the sprite semi transparent, by dithering, first pixel is off 
 - 11: Make the sprite semi transparent, by dithering, first pixel is on
 
