@@ -45,6 +45,11 @@ When you did a new command, and just realized you should not have.
 
 ## RENUMBER _StartLine,_Step
 Change line-numbers in your program
+PLANNED: Renumber also takes in consideration which method to use.
+There are these methods.
+1. plain. It just renumbers using startline and step
+2. data. It renumbers like in plain. But all data statements line numbers start with 1000, 2000, etc.
+3. rem. Each line starting with "REM -", starts on the next 1000. (REM - indicates a code section)
 
 ## REFORMAT
 Normalize spaces inside your program
