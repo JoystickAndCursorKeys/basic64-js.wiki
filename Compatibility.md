@@ -5,10 +5,12 @@
 `chr$`
 `clr`
 `cos`
+`def`
 `dim`
 `data`
 `end`
 `exp`
+`fn`
 `for`
 `get`
 `gosub`
@@ -70,8 +72,6 @@ Not yet implemented
 `close`
 `cmd`
 `cont`
-`def`
-`fn`
 `get#`
 `on`
 `open`
