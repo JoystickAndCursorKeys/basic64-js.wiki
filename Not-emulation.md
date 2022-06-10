@@ -6,7 +6,7 @@ What is the difference?
 
 In short, you can't resort to machine code to improve your coding, but
 you will have better access to other aspects of Commodore Basic, which most Emulators won't give you, since it breaks compatibility. 
-Also there is a basic extension you can enable so you want need to resort to machine code.
+Also there is a basic extension you can enable so you wont need to go to machine code, to do some more "fancy stuff".
 
 In other words, it's commodore basic re imagined, but optimized for a browser experience.
 In contrast, full emulators, are optimized for compatibility with games and demos.
